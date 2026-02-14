@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./vars.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src='https://cdn.tailwindcss.com/3.2.0' ></script>
+  <script src="./tailwind.config.js"></script>
+  <style>
+   a,
+   button,
+   input,
+   select,
+   h1,
+   h2,
+   h3,
+   h4,
+   h5,
+   * {
+       box-sizing: border-box;
+       margin: 0;
+       padding: 0;
+       border: none;
+       text-decoration: none;
+       background: none;
+   
+       -webkit-font-smoothing: antialiased;
+   }
+   
+   menu, ol, ul {
+       list-style-type: none;
+       margin: 0;
+       padding: 0;
+   }
+   </style>
+  <title>Document</title>
+</head>
+<body>
+  <div
+    class="card-container rounded-[40px] pt-2 w-[280px] h-[479px] relative overflow-hidden"
+    style="
+      background: linear-gradient(
+        180deg,
+        rgba(252, 252, 252, 0.7) 0%,
+        rgba(252, 252, 252, 0.56) 100%
+      );
+      box-shadow: 0px 16px 35px 0px rgba(21, 32, 30, 0.04),
+        0px 63px 63px 0px rgba(0, 0, 0, 0.04),
+        0px 142px 85px 0px rgba(0, 0, 0, 0.02),
+        0px 252px 101px 0px rgba(0, 0, 0, 0.01),
+        0px 393px 110px 0px rgba(0, 0, 0, 0);
+      backdrop-filter: blur(16px);
+    "
+  >
+    <!-- Sparkle particles -->
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    
+    <div
+      class="inner-border rounded-[40px] absolute right-0 left-0 bottom-0 top-0 overflow-hidden"
+      style="
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.1) 0%,
+          rgba(255, 255, 255, 0.02) 100%
+        );
+      "
+    >
+      <div
+        class="profile-image-wrapper rounded-[40px] absolute right-0 left-0 bottom-0 top-0 overflow-hidden"
+      >
+        <!-- Background Image Carousel -->
+        <div class="bg-carousel absolute inset-0">
+          <div class="carousel-slide active" style="background-image: url('9aa83352-9ff6-4a33-af76-45be0950bdb4.jpg')"></div>
+          <div class="carousel-slide" style="background-image: url('111a2939-f826-4d71-976b-6c39986fc19f.jpg')"></div>
+          <div class="carousel-slide" style="background-image: url('5413d81d-8fe0-4c74-a1e7-a5722f44fc04.jpg')"></div>
+          <div class="carousel-slide" style="background-image: url('c169f876-004b-4a92-9517-7e58fa30dfac.jpg')"></div>
+          <div class="carousel-slide" style="background-image: url('fc36ee1b-55eb-4bd9-bc8f-c5b469d18e91.jpg')"></div>
+        </div>
+        
+        <!-- Overlay gradients -->
+        <div
+          class="h-[257px] absolute right-[0.5px] left-[-0.5px] bottom-0"
+          style="
+            background: linear-gradient(
+              176.6deg,
+              rgba(247, 252, 252, 0) 0%,
+              rgba(244, 244, 244, 0.76) 100%
+            );
+          "
+        ></div>
+        
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+          <div class="indicator active" data-slide="0"></div>
+          <div class="indicator" data-slide="1"></div>
+          <div class="indicator" data-slide="2"></div>
+          <div class="indicator" data-slide="3"></div>
+          <div class="indicator" data-slide="4"></div>
+        </div>
+        <div
+          class="h-[225px] absolute right-[-0.5px] left-[0.5px] bottom-0"
+          style="
+            background: linear-gradient(
+              180deg,
+              rgba(0, 0, 0, 0) 0%,
+              rgba(0, 0, 0, 0.01) 8.068740367889404%,
+              rgba(0, 0, 0, 0.02) 15.536592900753021%,
+              rgba(0, 0, 0, 0.05) 22.495999932289124%,
+              rgba(0, 0, 0, 0.08) 29.039406776428223%,
+              rgba(0, 0, 0, 0.13) 35.25925874710083%,
+              rgba(0, 0, 0, 0.18) 41.24799966812134%,
+              rgba(0, 0, 0, 0.25) 47.09807336330414%,
+              rgba(0, 0, 0, 0.32) 52.90192365646362%,
+              rgba(0, 0, 0, 0.4) 58.75200033187866%,
+              rgba(0, 0, 0, 0.48) 64.74074125289917%,
+              rgba(0, 0, 0, 0.58) 70.96059322357178%,
+              rgba(0, 0, 0, 0.67) 77.50399708747864%,
+              rgba(0, 0, 0, 0.78) 84.46340560913086%,
+              rgba(0, 0, 0, 0.79) 91.9312596321106%,
+              rgba(0, 0, 0, 0.88) 100%
+            );
+            box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+          "
+        ></div>
+        <div
+          class="absolute right-[-0.5px] left-[0.5px] bottom-0 top-0"
+          style="
+            background: linear-gradient(
+                180deg,
+                rgba(0, 0, 0, 0) 0%,
+                rgba(0, 0, 0, 0) 8.068740367889404%,
+                rgba(0, 0, 0, 0) 15.536592900753021%,
+                rgba(0, 0, 0, 0) 22.495999932289124%,
+                rgba(0, 0, 0, 0) 29.039406776428223%,
+                rgba(0, 0, 0, 0.01) 35.25925874710083%,
+                rgba(0, 0, 0, 0.01) 41.24799966812134%,
+                rgba(0, 0, 0, 0.01) 47.09807336330414%,
+                rgba(0, 0, 0, 0.02) 52.90192365646362%,
+                rgba(0, 0, 0, 0.02) 58.75200033187866%,
+                rgba(0, 0, 0, 0.02) 64.74074125289917%,
+                rgba(0, 0, 0, 0.03) 70.96059322357178%,
+                rgba(0, 0, 0, 0.03) 77.50399708747864%,
+                rgba(0, 0, 0, 0.04) 84.46340560913086%,
+                rgba(0, 0, 0, 0.04) 91.9312596321106%,
+                rgba(0, 0, 0, 0.04) 100%
+              ),
+              linear-gradient(
+                180deg,
+                rgba(0, 0, 0, 0) 0%,
+                rgba(0, 0, 0, 0) 8.068740367889404%,
+                rgba(0, 0, 0, 0) 15.536592900753021%,
+                rgba(0, 0, 0, 0.01) 22.495999932289124%,
+                rgba(0, 0, 0, 0.01) 29.039406776428223%,
+                rgba(0, 0, 0, 0.02) 35.25925874710083%,
+                rgba(0, 0, 0, 0.03) 41.24799966812134%,
+                rgba(0, 0, 0, 0.04) 47.09807336330414%,
+                rgba(0, 0, 0, 0.05) 52.90192365646362%,
+                rgba(0, 0, 0, 0.06) 58.75200033187866%,
+                rgba(0, 0, 0, 0.07) 64.74074125289917%,
+                rgba(0, 0, 0, 0.09) 70.96059322357178%,
+                rgba(0, 0, 0, 0.1) 77.50399708747864%,
+                rgba(0, 0, 0, 0.12) 84.46340560913086%,
+                rgba(0, 0, 0, 0.12) 91.9312596321106%,
+                rgba(0, 0, 0, 0.13) 100%
+              ),
+              linear-gradient(
+                180deg,
+                rgba(0, 0, 0, 0) 0%,
+                rgba(0, 0, 0, 0.01) 8.068740367889404%,
+                rgba(0, 0, 0, 0.02) 15.536592900753021%,
+                rgba(0, 0, 0, 0.05) 22.495999932289124%,
+                rgba(0, 0, 0, 0.08) 29.039406776428223%,
+                rgba(0, 0, 0, 0.13) 35.25925874710083%,
+                rgba(0, 0, 0, 0.18) 41.24799966812134%,
+                rgba(0, 0, 0, 0.25) 47.09807336330414%,
+                rgba(0, 0, 0, 0.32) 52.90192365646362%,
+                rgba(0, 0, 0, 0.4) 58.75200033187866%,
+                rgba(0, 0, 0, 0.48) 64.74074125289917%,
+                rgba(0, 0, 0, 0.58) 70.96059322357178%,
+                rgba(0, 0, 0, 0.67) 77.50399708747864%,
+                rgba(0, 0, 0, 0.78) 84.46340560913086%,
+                rgba(0, 0, 0, 0.79) 91.9312596321106%,
+                rgba(0, 0, 0, 0.88) 100%
+              );
+          "
+        ></div>
+      </div>
+    </div>
+    <div
+      class="flex flex-col gap-0 items-start justify-start absolute right-0 left-0 bottom-0"
+    >
+      <div
+        class="pt-5 pr-7 pb-5 pl-7 flex flex-col gap-1 items-start justify-start self-stretch shrink-0 relative"
+      >
+        <div
+          class="flex flex-row gap-2 items-center justify-start shrink-0 relative"
+        >
+          <div
+            class="profile-name text-[#fafafa] text-left font-['SfProDisplay-Regular',_sans-serif] text-[25px] leading-normal font-normal relative"
+          >
+            Abu Sayeed
+          </div>
+          <div class="shrink-0 w-6 h-6 relative overflow-hidden">
+            <img
+              class="star-pulse w-[23.46px] h-[23.18px] absolute left-[50%] top-[50%] overflow-visible"
+              style="translate: -50% -50%"
+              src="star-10.svg"
+            />
+            <div
+              class="w-4 h-4 absolute left-[50%] top-[50%] overflow-hidden"
+              style="translate: -50% -50%"
+            >
+              <img
+                class="w-[68.72%] h-[51.54%] absolute right-[15.64%] left-[15.64%] bottom-[24.23%] top-[24.23%] overflow-visible"
+                src="group0.svg"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="profile-bio text-[#fafafa] text-left font-['SfProDisplay-Regular',_sans-serif] text-[15px] leading-normal font-normal relative self-stretch"
+          style="letter-spacing: -0.02em"
+        >
+          Building scalable apps | Learning daily | Open to collaboration
+        </div>
+      </div>
+      <div
+        class="pr-6 pb-6 pl-6 flex flex-row items-center justify-between self-stretch shrink-0 relative"
+      >
+        <div
+          class="flex flex-row gap-0 items-center justify-start flex-1 relative"
+        >
+          <div
+            class="stat-item flex flex-row gap-1 items-center justify-start flex-1 relative"
+          >
+            <div class="stat-icon shrink-0 w-[18px] h-[18px] relative">
+              <div
+                class="w-3.5 h-3.5 absolute left-[50%] top-[50%] overflow-hidden"
+                style="translate: -50% -50%; aspect-ratio: 1"
+              >
+                <img
+                  class="w-[64.85%] h-[80.56%] absolute right-[17.58%] left-[17.58%] bottom-[9.72%] top-[9.72%] overflow-visible"
+                  src="group1.svg"
+                />
+              </div>
+            </div>
+            <div
+              class="stats-number text-[#fdfdfd] text-left font-['SfProText-Semibold',_sans-serif] text-sm font-semibold relative"
+              style="letter-spacing: -0.01em"
+            >
+              312
+            </div>
+          </div>
+          <div
+            class="stat-item flex flex-row gap-1 items-center justify-start flex-1 relative"
+          >
+            <div class="stat-icon shrink-0 w-[18px] h-[18px] relative">
+              <div
+                class="w-3.5 h-3.5 absolute left-[50%] top-[50%] overflow-hidden"
+                style="translate: -50% -50%; aspect-ratio: 1"
+              >
+                <img
+                  class="w-[80.56%] h-[80.55%] absolute right-[9.72%] left-[9.72%] bottom-[9.72%] top-[9.73%] overflow-visible"
+                  src="group2.svg"
+                />
+              </div>
+            </div>
+            <div
+              class="stats-number text-[#fdfdfd] text-left font-['SfProText-Semibold',_sans-serif] text-sm font-semibold relative"
+              style="letter-spacing: -0.01em"
+            >
+              48
+            </div>
+          </div>
+        </div>
+        <a
+          href="https://www.facebook.com/abushaid.islam.shaid"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-facebook bg-[#bababa] hover:bg-[#1877f2] transition-colors duration-300 rounded-[32px] border-solid border-[rgba(24,24,24,0.03)] border pt-[11.5px] pr-[22px] pb-[11.5px] pl-[22px] flex flex-row gap-[5px] items-center justify-center shrink-0 h-11 relative overflow-hidden no-underline"
+          style="
+            box-shadow: 0px 0px 16px -4px rgba(132, 132, 132, 0.86),
+              inset 0px 1.5px 6px 0px rgba(255, 255, 255, 1);
+          "
+        >
+          <div
+            class="text-[#000000] text-left font-['SfCompactRounded-Regular',_sans-serif] text-sm font-normal relative"
+            style="letter-spacing: -0.01em"
+          >
+            Facebook
+          </div>
+          <div class="btn-icon shrink-0 w-[18px] h-[18px] relative overflow-hidden">
+            <img
+              class="w-[63.89%] h-[63.89%] absolute right-[18.06%] left-[18.06%] bottom-[18.06%] top-[18.06%] overflow-visible"
+              src="group3.svg"
+            />
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="logo-float w-9 h-[35px] absolute left-7 top-[33px] overflow-hidden">
+      <img
+        class="w-[100%] h-[100%] absolute right-[0%] left-[0%] bottom-[0%] top-[0%] overflow-visible"
+        src="group4.svg"
+      />
+    </div>
+  </div>
+  
+  <script>
+    // Auto-scrolling Background Carousel
+    (function() {
+      const slides = document.querySelectorAll('.carousel-slide');
+      const indicators = document.querySelectorAll('.indicator');
+      let currentSlide = 0;
+      let slideInterval;
+      const slideDuration = 4000; // 4 seconds per slide
+      
+      function goToSlide(index) {
+        // Remove active class from current slide
+        slides[currentSlide].classList.remove('active');
+        indicators[currentSlide].classList.remove('active');
+        
+        // Update current slide index
+        currentSlide = index;
+        
+        // Add active class to new slide
+        slides[currentSlide].classList.add('active');
+        indicators[currentSlide].classList.add('active');
+      }
+      
+      function nextSlide() {
+        const next = (currentSlide + 1) % slides.length;
+        goToSlide(next);
+      }
+      
+      function startAutoPlay() {
+        slideInterval = setInterval(nextSlide, slideDuration);
+      }
+      
+      function stopAutoPlay() {
+        clearInterval(slideInterval);
+      }
+      
+      // Add click events to indicators
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+          stopAutoPlay();
+          goToSlide(index);
+          startAutoPlay();
+        });
+      });
+      
+      // Pause on hover (optional - remove if you want continuous scrolling)
+      const carousel = document.querySelector('.bg-carousel');
+      carousel.addEventListener('mouseenter', stopAutoPlay);
+      carousel.addEventListener('mouseleave', startAutoPlay);
+      
+      // Start auto-play
+      startAutoPlay();
+    })();
+    
+    // Premium 3D Tilt Effect
+    (function() {
+      const card = document.querySelector('.card-container');
+      let isHovering = false;
+      
+      card.addEventListener('mouseenter', () => {
+        isHovering = true;
+      });
+      
+      card.addEventListener('mouseleave', () => {
+        isHovering = false;
+        card.style.transform = 'rotateX(0) rotateY(0)';
+      });
+      
+      card.addEventListener('mousemove', (e) => {
+        if (!isHovering) return;
+        
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        
+        const rotateX = ((y - centerY) / centerY) * -8;
+        const rotateY = ((x - centerX) / centerX) * 8;
+        
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        card.style.transition = 'transform 0.1s ease-out';
+      });
+    })();
+  </script>
+</body>
+</html>

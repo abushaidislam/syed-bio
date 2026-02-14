@@ -1,0 +1,472 @@
+/* Premium Card Styles */
+
+/* Base card container - premium glassmorphism */
+.card-container {
+  max-width: 320px;
+  width: 90vw;
+  height: auto;
+  min-height: 500px;
+  aspect-ratio: 280/479;
+  margin: 20px auto;
+  animation: fadeInUp 0.8s ease-out;
+  /* Premium multi-layer glass effect */
+  background: 
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.05) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(252, 252, 252, 0.7) 0%,
+      rgba(252, 252, 252, 0.56) 100%
+    ) !important;
+  box-shadow: 
+    0 8px 32px 0 rgba(31, 38, 135, 0.15),
+    0 2px 8px 0 rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 0 60px rgba(100, 100, 255, 0.1) !important;
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* Premium shine effect */
+.card-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 100%
+  );
+  animation: shine 5s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 5;
+  border-radius: 40px;
+}
+
+@keyframes shine {
+  0%, 100% {
+    left: -100%;
+  }
+  50% {
+    left: 100%;
+  }
+}
+
+/* Ambient glow behind card */
+.card-container::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120%;
+  height: 120%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(100, 150, 255, 0.15) 0%,
+    transparent 70%
+  );
+  z-index: -1;
+  animation: ambientPulse 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes ambientPulse {
+  0%, 100% {
+    opacity: 0.5;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+}
+
+/* Premium inner border */
+.inner-border {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 640px) {
+  .card-container {
+    width: 95vw;
+    max-width: 340px;
+    margin: 16px auto;
+  }
+  
+  .profile-name {
+    font-size: 22px !important;
+  }
+  
+  .profile-bio {
+    font-size: 13px !important;
+  }
+  
+  .stats-number {
+    font-size: 13px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .card-container {
+    width: 100vw;
+    max-width: none;
+    margin: 10px;
+    border-radius: 24px;
+  }
+  
+  .inner-border {
+    border-radius: 20px;
+  }
+}
+
+/* Fade in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Floating animation for logo */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.logo-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Star icon pulse */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.star-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Stats counter animation */
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stat-item {
+  animation: countUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.stat-item:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.stat-item:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+/* Premium Facebook button - WITH HOVER EFFECTS */
+.btn-facebook {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-facebook::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-facebook:hover::before {
+  left: 100%;
+}
+
+.btn-facebook:hover {
+  background: linear-gradient(135deg, #1877f2 0%, #1565c0 100%) !important;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(24, 119, 242, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+}
+
+.btn-facebook:hover div {
+  color: white !important;
+}
+
+.btn-facebook:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Name typing effect */
+@keyframes typeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.profile-name {
+  animation: typeIn 0.6s ease-out forwards;
+}
+
+/* Bio fade in */
+@keyframes bioFadeIn {
+  from {
+    opacity: 0;
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+.profile-bio {
+  animation: bioFadeIn 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+/* Stats icon animation */
+@keyframes iconPop {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.stat-icon {
+  animation: iconPop 0.5s ease-out forwards;
+  animation-delay: 0.6s;
+  transform: scale(0);
+}
+
+/* Facebook button icon animation */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.btn-icon {
+  animation: slideInRight 0.4s ease-out forwards;
+  animation-delay: 0.7s;
+  opacity: 0;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Premium body background */
+body {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 10px;
+  }
+}
+
+/* Background Image Carousel */
+.bg-carousel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 40px;
+}
+
+.carousel-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1s ease-in-out, transform 6s ease;
+  transform: scale(1);
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.carousel-slide.active {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Ken Burns effect - subtle zoom */
+@keyframes kenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.15);
+  }
+}
+
+.carousel-slide.active {
+  animation: kenBurns 5s ease-out forwards;
+}
+
+/* Premium carousel indicators - positioned at TOP */
+.carousel-indicators {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.indicator.active {
+  background: rgba(255, 255, 255, 0.9);
+  width: 18px;
+  border-radius: 3px;
+}
+
+/* Smooth slide transition overlay with blur */
+.carousel-slide::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(31, 37, 39, 0) 30%,
+    rgba(31, 37, 39, 0.4) 60%,
+    rgba(31, 37, 39, 0.7) 100%
+  );
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  pointer-events: none;
+}
+
+/* Profile image wrapper - NO HOVER ZOOM */
+/* Hover effects removed for clean design */
+
+/* Premium text styling with gradient */
+.profile-name {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  font-weight: 600;
+  background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 50%, #ffffff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+}
+
+.profile-bio {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  line-height: 1.5;
+}
+
+/* Premium stats styling */
+.stats-number {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Floating sparkle particles */
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0;
+  animation: sparkleFloat 3s ease-in-out infinite;
+  box-shadow: 0 0 6px 2px rgba(255, 255, 255, 0.8);
+}
+
+@keyframes sparkleFloat {
+  0%, 100% {
+    opacity: 0;
+    transform: translateY(0) scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-20px) scale(1);
+  }
+}
+
+.sparkle:nth-child(1) { left: 10%; top: 20%; animation-delay: 0s; }
+.sparkle:nth-child(2) { left: 80%; top: 15%; animation-delay: 0.5s; }
+.sparkle:nth-child(3) { left: 60%; top: 70%; animation-delay: 1s; }
+.sparkle:nth-child(4) { left: 25%; top: 60%; animation-delay: 1.5s; }
+.sparkle:nth-child(5) { left: 70%; top: 40%; animation-delay: 2s; }
+.sparkle:nth-child(6) { left: 15%; top: 80%; animation-delay: 2.5s; }

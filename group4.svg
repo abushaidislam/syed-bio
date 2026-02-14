@@ -1,0 +1,24 @@
+<svg width="36" height="35" viewBox="0 0 36 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_n_3_13)">
+<path d="M36 17.5C36 7.83501 27.9411 0 18 0C8.05887 0 0 7.83501 0 17.5C0 26.2348 6.58234 33.4746 15.1875 34.7874V22.5586H10.6172V17.5H15.1875V13.6445C15.1875 9.25859 17.8748 6.83594 21.9864 6.83594C23.9557 6.83594 26.0156 7.17773 26.0156 7.17773V11.4844H23.7459C21.5098 11.4844 20.8125 12.8333 20.8125 14.2173V17.5H25.8047L25.0066 22.5586H20.8125V34.7874C29.4177 33.4746 36 26.2348 36 17.5Z" fill="#1877F2"/>
+<path d="M25.0066 22.5586L25.8047 17.5H20.8125V14.2173C20.8125 12.8333 21.5098 11.4844 23.7459 11.4844H26.0156V7.17773C26.0156 7.17773 23.9557 6.83594 21.9864 6.83594C17.8748 6.83594 15.1875 9.25859 15.1875 13.6445V17.5H10.6172V22.5586H15.1875V34.7874C16.1039 34.9272 17.0432 35 18 35C18.9568 35 19.8961 34.9272 20.8125 34.7874V22.5586H25.0066Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_n_3_13" x="0" y="0" width="36" height="35" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" stitchTiles="stitch" numOctaves="3" result="noise" seed="633" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_3_13">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+</defs>
+</svg>
